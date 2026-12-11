@@ -205,6 +205,8 @@ The AI coding market has matured into a landscape dominated by tech giants and h
   Ultralight multi-model CLI agent built with Ink.
 - **[CLAII](https://github.com/agencyswarm/CLAII)** [![GitHub_Stars](https://img.shields.io/github/stars/agencyswarm/CLAII?style=social&color=white)](https://github.com/agencyswarm/CLAII/stargazers) 🐝
   CLI-first AI coding agent with multi-agent orchestration and MCP toolchains.
+- **[agentty](https://github.com/agentty-org/agentty)** [![GitHub_Stars](https://img.shields.io/github/stars/agentty-org/agentty?style=social&color=white)](https://github.com/agentty-org/agentty/stargazers) ⚙️
+  Agent harness for the terminal in one static C++ binary — ready to type in 47 ms, 21 MB idle, running the Claude/ChatGPT/Copilot plan you already pay for or any local model.
 
 ---
 
