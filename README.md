@@ -205,6 +205,8 @@ The AI coding market has matured into a landscape dominated by tech giants and h
   Ultralight multi-model CLI agent built with Ink.
 - **[CLAII](https://github.com/agencyswarm/CLAII)** [![GitHub_Stars](https://img.shields.io/github/stars/agencyswarm/CLAII?style=social&color=white)](https://github.com/agencyswarm/CLAII/stargazers) 🐝
   CLI-first AI coding agent with multi-agent orchestration and MCP toolchains.
+- **[xibe](https://github.com/xibe-ai/xibe)** [![GitHub_Stars](https://img.shields.io/github/stars/xibe-ai/xibe?style=social&color=white)](https://github.com/xibe-ai/xibe/stargazers) 🧭
+  Open-source (MIT) terminal coding agent in one small C++26 binary: any model or a local one, commands behind an OS-enforced sandbox, a local retrieval engine instead of pasted files, ACP and MCP entry points. Formerly agentty.
 
 ---
 
