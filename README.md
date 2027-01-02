@@ -205,6 +205,8 @@ The AI coding market has matured into a landscape dominated by tech giants and h
   Ultralight multi-model CLI agent built with Ink.
 - **[CLAII](https://github.com/agencyswarm/CLAII)** [![GitHub_Stars](https://img.shields.io/github/stars/agencyswarm/CLAII?style=social&color=white)](https://github.com/agencyswarm/CLAII/stargazers) 🐝
   CLI-first AI coding agent with multi-agent orchestration and MCP toolchains.
+  - **[superblood](https://github.com/yanstd888/superblood)**![GitHub stars](https://img.shields.io/github/stars/yanstd888/superblood?style=social)
+    Pre-alpha, self-hosted coding-agent harness in Blood with quota-aware 429 fallback, Telegram supervision, scope-lock, and secret redaction.
 
 ---
 
